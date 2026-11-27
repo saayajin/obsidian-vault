@@ -89,4 +89,4 @@ tldraw | tldraw | Apache-2.0 | [GitHub](https://github.com/tldraw/obsidian-plugi
 
 Some components listed above do not declare a redistribution license and are included in this repository without the authors' express permission, only for personal use and sharing with people close to me. All rights to them belong to their respective authors, and the credits indicate the origin of each one.
 
-If you are the author of any of these components and want it removed or the attribution changed, please contact me at **saay.ghost@gmail.com** and the request will be handled as soon as possible.
+If you are the author of any of these components and want it removed or the attribution changed, please contact me at **saay@astermail.org** and the request will be handled as soon as possible.
