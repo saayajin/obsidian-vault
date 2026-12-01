@@ -8,7 +8,7 @@
   "logoScale": 1.2,
   "iconColorType": "default",
   "wordmark": "Obsidian",
-  "customFont": "interfaceFont",
+  "customFont": "textFont",
   "fontSize": "4em",
   "fontColorType": "default",
   "fontWeight": 600,
@@ -25,7 +25,7 @@
   "recentFilesStore": [
     {
       "filepath": "Welcome.md",
-      "timestamp": 1795201108928
+      "timestamp": 1796150516253
     }
   ],
   "bookmarkedFileStore": [],
